@@ -66,11 +66,14 @@ public class MainActivity extends AppCompatActivity {
                 try{
                     wynik = Integer.parseInt(kod.getText().toString().trim());
                     if(wynik < 100000 && wynik>9999){
-                        //Toast.makeText(, "Dane przesyłki zostały wprowadzone", Toast.LENGTH_LONG).show();
+                        Toast.makeText(MainActivity.this, "Dane przesyłki zostały wprowadzone", Toast.LENGTH_LONG).show();
+                    }
+                    else{
+                        Toast.makeText(MainActivity.this, "Nieprawidłowa liczba cyfr w kodzie pocztowym", Toast.LENGTH_LONG).show();
                     }
                 }
                 catch(Exception e){
-
+                    Toast.makeText(MainActivity.this, "Kod pocztowy powinien się składać z samych cyfr", Toast.LENGTH_LONG).show();
                 }
             }
         });
